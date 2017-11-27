@@ -4,7 +4,7 @@ Quests desenvolvidas para acelerar o processo de up do personagem, iniciando-se 
 
 ## Quests disponiveis:
 
-* Defensor da Alma
+### Defensor da Alma
 + Necessário: Vela do Coveiro
 + Localização: X 2374 Y 2097 (Campo de Armia)
 + Level necessário: 40 - 75
@@ -12,7 +12,7 @@ Quests desenvolvidas para acelerar o processo de up do personagem, iniciando-se 
 + Exp: +11.000
 + Gold: +3.000
 
-* Jardim do Deus
+### Jardim do Deus
 + Necessário: Colheira do Jardineiro
 + Localização: X 2220 Y 1714 (Campo de Azran)
 + Level necessário: 80 - 95
@@ -20,7 +20,7 @@ Quests desenvolvidas para acelerar o processo de up do personagem, iniciando-se 
 + Exp: +22.000
 + Gold: +5.000
 
-* Ressureicao do Cavaleiro Negro
+### Ressureicao do Cavaleiro Negro
 + Necessário: Cura do Batedor
 + Localização: X 452 Y 3912 (Dungeon)
 + Level necessário: 100 - 145
@@ -28,7 +28,7 @@ Quests desenvolvidas para acelerar o processo de up do personagem, iniciando-se 
 + Exp: +44.000
 + Gold: +7.000
 
-* Hidra Imortal
+### Hidra Imortal
 + Necessário: Mana do Batedor
 + Localização: X 667 Y 3767 (Dungeon)
 + Level necessário: 150 - 195
@@ -36,9 +36,9 @@ Quests desenvolvidas para acelerar o processo de up do personagem, iniciando-se 
 + Exp: +88.000
 + Gold: +9.000
 
-* Inicio da Infelicidade
+### Inicio da Infelicidade
 + Necessário: Emblema do Guarda
-+ Localização: X 1300 Y 4036
++ Localização: X 1300 Y 4036 (Sub-Mundo)
 + Level necessário: 200 - 270
 + Recompensa: Pedra da Alma do Elfo
 + Exp: +176.000
