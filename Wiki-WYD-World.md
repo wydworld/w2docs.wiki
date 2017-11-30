@@ -1,1 +1,0 @@
-Selecione um guia no menu lateral!
